@@ -1,4 +1,8 @@
-const int TRIG = 9, ECHO = 10;
+#include <DHT.h>
+
+#define DHT_PIN   2
+#define DHT_TYPE  DHT22
+#define LED_PIN   8const int TRIG = 9, ECHO = 10;
 const int BUZZER = 8, GREEN_LED = 6, RED_LED = 7;
 
 const unsigned long READ_INTERVAL_MS = 100;
